@@ -25,6 +25,7 @@ const AddStudentForm: React.FC = () => {
 
   const validate = () => {
     const newErrors: Record<string, string> = {};
+    console.log("my record")
 
     if (!newStudent.name.trim()) newErrors.name = "Name is required";
     else if (newStudent.name.trim().length < 2)
@@ -219,6 +220,7 @@ const AddStudentForm: React.FC = () => {
         onClick={() => navigate("/students")}
         className="w-full bg-gray-500 text-white py-2 rounded hover:bg-gray-600 transition"
       >
+        
         Back to Student Records
       </button>
     </form>
